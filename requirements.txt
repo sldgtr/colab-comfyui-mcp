@@ -1,0 +1,6 @@
+mcp>=1.16,<2
+httpx>=0.28,<1
+pydantic>=2.11,<3
+google-colab-cli==0.8.1
+filelock>=3.29.2,<4
+psutil>=7.2,<8

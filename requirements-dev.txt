@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8,<10
+nbformat>=5.10,<6
+aiohttp>=3.11,<4

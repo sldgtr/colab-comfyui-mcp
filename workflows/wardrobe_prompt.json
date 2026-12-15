@@ -1,0 +1,101 @@
+{
+  "1": {
+    "class_type": "AnimaV5RandomPrompt",
+    "inputs": {
+      "nsfw_level": "sfw",
+      "seed": 0,
+      "tag_cap": "自动",
+      "base_prob": 0.65,
+      "disabled_sections": "",
+      "lock_fields": "",
+      "force_role": "",
+      "weights_json": "",
+      "extra_body": "",
+      "appearance_follow": true,
+      "selected_roles": "",
+      "big_breasts": false,
+      "role_works": "",
+      "breast_size": "不指定",
+      "outfit_style": "随机",
+      "role_fav_only": false,
+      "hair_follow": true,
+      "hair_len_pick": "角色标签发型",
+      "hair_tie_pick": "角色标签发型",
+      "hair_curl_pick": "角色标签发型",
+      "hair_acc_pick": "角色标签发型",
+      "role_pick": true,
+      "scene_pick": true
+    }
+  },
+  "2": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "1",
+        0
+      ]
+    }
+  },
+  "3": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "1",
+        1
+      ]
+    }
+  },
+  "4": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "1",
+        2
+      ]
+    }
+  },
+  "5": {
+    "class_type": "AnimaV5PromptCheck",
+    "inputs": {
+      "text": "blue sky, clouds",
+      "level": "sfw",
+      "auto_fix": false
+    }
+  },
+  "6": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "5",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "5",
+        1
+      ]
+    }
+  },
+  "8": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "5",
+        2
+      ]
+    }
+  },
+  "9": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "5",
+        3
+      ]
+    }
+  }
+}

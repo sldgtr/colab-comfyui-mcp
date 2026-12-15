@@ -1,0 +1,36 @@
+# Local config and secrets
+config.json
+config.json.bak*
+.config-*.tmp
+
+# Colab runtime state (SSH keys, logs, session state)
+.colab-runtime/
+colab-runtime/
+
+# Local research / logs / scratch output
+research/
+output/
+err.txt
+out.txt
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.verification/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
