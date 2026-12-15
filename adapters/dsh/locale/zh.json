@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Colab ComfyUI 生图 MCP",
+    "description": "连接本地 colab-comfyui stdio 服务，让智能体切换 ComfyUI 端点、列出资源、检查提示词，并在 Google Colab 上生成图片。"
+  }
+}

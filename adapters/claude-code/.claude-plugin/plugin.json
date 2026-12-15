@@ -1,0 +1,9 @@
+{
+  "name": "colab-comfyui",
+  "version": "1.0.0",
+  "description": "Local stdio MCP server bridging MCP clients to ComfyUI running on Google Colab.",
+  "author": {
+    "name": "colab-comfyui-mcp contributors"
+  },
+  "license": "MIT"
+}

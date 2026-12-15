@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "colab-comfyui": {
+      "type": "local",
+      "command": [
+        "C:\\path\\to\\colab-comfyui-mcp\\.venv\\Scripts\\python.exe",
+        "C:\\path\\to\\colab-comfyui-mcp\\mcp_server\\server.py"
+      ],
+      "environment": {
+        "COMFYUI_OUTPUT_DIR": "C:\\path\\to\\colab-comfyui-mcp\\output"
+      },
+      "enabled": true
+    }
+  }
+}

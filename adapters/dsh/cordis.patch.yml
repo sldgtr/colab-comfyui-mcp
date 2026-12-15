@@ -1,0 +1,12 @@
+- insert:
+    - id: colab-comfyui-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: colab-comfyui
+        transport: stdio
+        command: "C:\\path\\to\\colab-comfyui-mcp\\.venv\\Scripts\\python.exe"
+        args:
+          - "C:\\path\\to\\colab-comfyui-mcp\\mcp_server\\server.py"
+        env:
+          COMFYUI_OUTPUT_DIR: "C:\\path\\to\\colab-comfyui-mcp\\output"
+        failOnStartupError: true

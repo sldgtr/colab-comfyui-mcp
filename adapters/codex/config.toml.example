@@ -1,0 +1,13 @@
+# Merge into ~/.codex/config.toml (or .codex/config.toml in a project).
+# Replace the placeholder checkout paths with your own.
+
+[mcp_servers.colab-comfyui]
+command = "C:\\path\\to\\colab-comfyui-mcp\\.venv\\Scripts\\python.exe"
+args = ["C:\\path\\to\\colab-comfyui-mcp\\mcp_server\\server.py"]
+startup_timeout_sec = 30
+# Image jobs poll for up to 900 seconds; keep the tool timeout above that.
+tool_timeout_sec = 960
+
+[mcp_servers.colab-comfyui.env]
+COMFYUI_OUTPUT_DIR = "C:\\path\\to\\colab-comfyui-mcp\\output"
+# COMFYUI_CONFIG = "C:\\path\\to\\colab-comfyui-mcp\\config.json"

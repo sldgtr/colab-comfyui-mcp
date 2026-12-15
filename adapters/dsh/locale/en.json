@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Colab ComfyUI MCP",
+    "description": "Connects the local colab-comfyui stdio server so the agent can switch ComfyUI endpoints, list resources, check prompts, and generate images on Google Colab."
+  }
+}

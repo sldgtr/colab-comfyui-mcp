@@ -58,6 +58,20 @@ Environment variables:
 | `COMFYUI_OUTPUT_DIR` | `./output` (current working directory) | Root directory for downloaded images; `colab/` and `local/` subfolders are created automatically. |
 | `COMFYUI_CONFIG` | `<project>/config.json` | Optional config path override. |
 
+## Harness adapters
+
+Ready-made configurations live under [`adapters/`](adapters). Replace the placeholder checkout and Python paths with your own before use.
+
+| Harness | Files | How to use |
+| --- | --- | --- |
+| DSH | [`adapters/dsh/`](adapters/dsh) | Configuration-only `@deepseek-ai/dsh-mcp-client` stdio bundle. Edit `cordis.patch.yml` (`command`, `args`, `env`) and install the folder with DSH `plugin_manager` (`install_bundle`). |
+| Codex | [`adapters/codex/config.toml.example`](adapters/codex/config.toml.example), [`adapters/codex/SKILL.md`](adapters/codex/SKILL.md) | Merge `[mcp_servers.colab-comfyui]` into `~/.codex/config.toml`; copy `SKILL.md` to `~/.codex/skills/colab-comfyui/`. The example raises `tool_timeout_sec` for image jobs. |
+| Claude Code | [`adapters/claude-code/`](adapters/claude-code) | Plugin folder containing `.mcp.json`, `.claude-plugin/plugin.json`, and `skills/colab-comfyui/SKILL.md`. Load it as a plugin or merge `.mcp.json` into your project. |
+| OpenCode | [`adapters/opencode/opencode.example.json`](adapters/opencode/opencode.example.json), [`adapters/opencode/skills/colab-comfyui/SKILL.md`](adapters/opencode/skills/colab-comfyui/SKILL.md) | Merge `mcp.colab-comfyui` into `opencode.json`; copy the skill to your OpenCode skills directory. |
+| Cursor | [`adapters/cursor/mcp.example.json`](adapters/cursor/mcp.example.json) | Merge `mcpServers.colab-comfyui` into `.cursor/mcp.json`. |
+
+If the client applies a short tool-call timeout, raise it for image generation: the server polls jobs for up to 900 seconds.
+
 ## CLI: start and stop Colab
 
 Run from the project root with the venv Python:
@@ -198,6 +212,20 @@ py -3.12 -m venv .venv
 | --- | --- | --- |
 | `COMFYUI_OUTPUT_DIR` | `./output`（当前工作目录） | 下载图片的根目录，自动创建 `colab/` 和 `local/` 子目录。 |
 | `COMFYUI_CONFIG` | `<项目>/config.json` | 可选的配置文件路径覆盖。 |
+
+## 各宿主适配配置
+
+[`adapters/`](adapters) 下提供了各客户端的现成配置，使用前请把示例里的占位路径换成你自己的仓库和 Python 路径。
+
+| 宿主 | 文件 | 用法 |
+| --- | --- | --- |
+| DSH | [`adapters/dsh/`](adapters/dsh) | 仅配置的 `@deepseek-ai/dsh-mcp-client` stdio bundle。修改 `cordis.patch.yml` 里的 `command`、`args`、`env`，再用 DSH 的 `plugin_manager`（`install_bundle`）安装该目录。 |
+| Codex | [`adapters/codex/config.toml.example`](adapters/codex/config.toml.example)、[`adapters/codex/SKILL.md`](adapters/codex/SKILL.md) | 把 `[mcp_servers.colab-comfyui]` 合并进 `~/.codex/config.toml`；把 `SKILL.md` 复制到 `~/.codex/skills/colab-comfyui/`。示例已调高 `tool_timeout_sec` 以适配出图耗时。 |
+| Claude Code | [`adapters/claude-code/`](adapters/claude-code) | 插件目录，包含 `.mcp.json`、`.claude-plugin/plugin.json` 和 `skills/colab-comfyui/SKILL.md`；按插件加载，或把 `.mcp.json` 合并到项目里。 |
+| OpenCode | [`adapters/opencode/opencode.example.json`](adapters/opencode/opencode.example.json)、[`adapters/opencode/skills/colab-comfyui/SKILL.md`](adapters/opencode/skills/colab-comfyui/SKILL.md) | 把 `mcp.colab-comfyui` 合并进 `opencode.json`；把技能目录复制到 OpenCode 的 skills 目录。 |
+| Cursor | [`adapters/cursor/mcp.example.json`](adapters/cursor/mcp.example.json) | 把 `mcpServers.colab-comfyui` 合并进 `.cursor/mcp.json`。 |
+
+本地客户端若配置了较短的工具调用超时，出图前请先调大：服务端轮询图像任务最长 900 秒。
 
 ## 用 CLI 启停 Colab
 
